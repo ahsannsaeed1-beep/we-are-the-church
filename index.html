@@ -71,7 +71,24 @@ header.solid .burger{color:var(--navy);background:transparent}
 .drawer a.big{display:block;font-family:"Cormorant Garamond",serif;font-size:2rem;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14)}
 .drawer .btn{margin-top:22px;width:100%}
 .close-x{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:1.1rem}
-@media(max-width:1120px){.links,.nav-cta{display:none}.burger{display:block}}
+.nav-cta .btn{white-space:nowrap}
+/* Narrower desktop: progressively tighten so logo + links + GIVE + PLAN YOUR VISIT always fit */
+@media(min-width:1201px) and (max-width:1330px){
+  .nav{gap:18px}.links{gap:14px}.links a{font-size:.79rem}
+  .logo-text b{font-size:1.14rem}.nav-cta .btn{padding:10px 17px;font-size:.76rem}
+}
+@media(min-width:1121px) and (max-width:1200px){
+  .nav{gap:14px}.links{gap:11px}.links a{font-size:.75rem;padding:10px 1px}
+  .logo{gap:10px}.logo-mark{width:42px;height:42px}.logo-text b{font-size:1.08rem}
+  .nav-cta{gap:8px}.nav-cta .btn{padding:9px 15px;font-size:.73rem;letter-spacing:.12em}
+}
+@media(min-width:1024px) and (max-width:1120px){
+  .nav{gap:11px}.links{gap:9px}.links a{font-size:.72rem;padding:10px 1px}
+  .logo{gap:9px}.logo-mark{width:38px;height:38px}.logo-text b{font-size:1rem}
+  .logo-text span{letter-spacing:.24em}
+  .nav-cta{gap:7px}.nav-cta .btn{padding:8px 12px;font-size:.7rem;letter-spacing:.1em}
+}
+@media(max-width:1023px){.links,.nav-cta{display:none}.burger{display:block}}
 @media(max-width:640px){.hero-img{object-position:74% 30%}.hero .eyebrow{letter-spacing:.16em;font-size:.66rem}.hero::after{background:linear-gradient(180deg,rgba(8,20,38,.72),rgba(8,20,38,.42) 55%,rgba(8,20,38,.78))}}
 @media(max-width:480px){.logo-text b{font-size:1.02rem}.logo-text span{font-size:.54rem;letter-spacing:.22em}.logo-mark{width:38px;height:38px}}
 
